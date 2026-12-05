@@ -25,12 +25,12 @@ Na faculdade, faço exercícios de **Python** em Algoritmos e projetos de **Ardu
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [Viaje Mais](https://github.com/HenryGodoi/Viaje-Mais) | PWA que vende com desconto as vagas que sobram em passeios da Quarta Colônia (RS). Campeão do Ideathon 2026 | HTML, CSS, JavaScript, Node.js |
-| [Estacionamento de aeronaves](https://github.com/HenryGodoi/Lab-De-Algoritmos-AMF/tree/main/Semana14) | Trabalho de Algoritmos: vagas, fila de espera, cobrança por diária e gráfico da ocupação | Python, matplotlib |
+| [Portfólio do Bad](https://bad-portifolio.vercel.app) | Site para um artista: divulga o mangá Ragnarok e reúne as artes do Bad. Fiz o design e o código, com auxílio de IA; o repositório é privado | Next.js, Tailwind CSS, GSAP, Lenis |
 | [Agendamentos CEEAM](https://github.com/luiz-alawi/ceeam) | Sistema de reserva das quadras do Centro Esportivo da AMF, [no ar](https://ceeam.vercel.app). Fiz o front-end e o UI/UX no Figma; o back-end é do Luiz Alawi | Figma, Next.js, React, TypeScript |
 
 <h2 align="center"><img src="img/espiral.webp" width="24" alt=""> Atividades de aula</h2>
 
-- [Lab de Algoritmos](https://github.com/HenryGodoi/Lab-De-Algoritmos-AMF): exercícios de Python organizados por semana.
+- [Lab de Algoritmos](https://github.com/HenryGodoi/Lab-De-Algoritmos-AMF): exercícios de Python organizados por semana, com o trabalho do estacionamento de aeronaves.
 - [Código Morse por infravermelho](https://github.com/HenryGodoi/Trabalho_G2-Codigo_Morse): dois Arduinos trocando mensagens em Morse por luz infravermelha, com interface web.
 - [Controle de processo com potenciômetros](https://github.com/HenryGodoi/A1---Henry), [portões com servo motor](https://github.com/HenryGodoi/Atividade-com-botoes) e [LED RGB com potenciômetros](https://github.com/HenryGodoi/RGB-e-Potenci-metros): exercícios de Arduino no Tinkercad.
 
